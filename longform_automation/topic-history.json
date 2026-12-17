@@ -638,5 +638,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 혈당이 낮아질 때 나타나는 몸의 경고 신호와 규칙적인 식사의 중요성",
+    "title": "손이 떨리고 식은땀이 난다면? 혈당 저하가 몸에 보내는 신호",
+    "created_at": "2026-12-17T23:43:33",
+    "automated": true,
+    "video_id": "WspFxP9TEN8",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
