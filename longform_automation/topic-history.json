@@ -648,5 +648,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 간헐적으로 숨이 차는 증상이 심장과 폐에 보내는 초기 신호",
+    "title": "계단에서 숨이 차는 이유, 심장과 폐가 보내는 초기 신호",
+    "created_at": "2026-12-18T23:47:32",
+    "automated": true,
+    "video_id": "cKsm84oVono",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
