@@ -658,5 +658,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 여성의 철분 저장량이 줄어 빈혈로 이어지는 원리와 예방 습관",
+    "title": "어지럽고 쉽게 지치는 이유, 철분 부족이 빈혈로 이어지는 과정",
+    "created_at": "2026-12-19T23:10:36",
+    "automated": true,
+    "video_id": "BboxWAKX0jY",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
