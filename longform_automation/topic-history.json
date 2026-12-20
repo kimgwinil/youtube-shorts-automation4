@@ -668,5 +668,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 피부 장벽이 약해지는 원리와 아토피 피부염 악화를 줄이는 생활 습관",
+    "title": "피부 장벽은 왜 약해질까? 아토피 피부염을 줄이는 생활 습관",
+    "created_at": "2026-12-20T23:40:56",
+    "automated": true,
+    "video_id": "H7v9MhfOQUo",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
