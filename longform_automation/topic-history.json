@@ -688,5 +688,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 눈의 수정체가 혼탁해지는 원리와 백내장 예방 습관",
+    "title": "눈앞이 흐려지는 이유, 백내장은 어떻게 시작될까?",
+    "created_at": "2026-12-23T00:34:43",
+    "automated": true,
+    "video_id": "FvWVe6sNto4",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
