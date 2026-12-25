@@ -708,5 +708,15 @@
     "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
     "tts_provider": "elevenlabs",
     "macos_say_voice": null
+  },
+  {
+    "topic": "건강상식: 췌장 베타세포가 혈당을 조절하는 원리와 당뇨병 초기 신호를 알아차리는 습관",
+    "title": "췌장 베타세포는 어떻게 혈당을 조절할까? 당뇨병 초기 신호와 예방 습관",
+    "created_at": "2026-12-25T00:22:25",
+    "automated": true,
+    "video_id": "xfkFAqngzBo",
+    "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "tts_provider": "elevenlabs",
+    "macos_say_voice": null
   }
 ]
